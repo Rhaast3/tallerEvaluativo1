@@ -6,7 +6,11 @@ body {
     color: #333;
 }
 header {
+<<<<<<< HEAD
     background-color: #0077b6;
+=======
+    background-color: #f1bfbf;
+>>>>>>> b837751 (Segundo commit)
     color: white;
     text-align: center;
     padding: 20px;
@@ -24,14 +28,22 @@ section {
     box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
 h1, h2 {
+<<<<<<< HEAD
     color: #0077b6;
+=======
+    color: #b60000;
+>>>>>>> b837751 (Segundo commit)
 }
 ul {
     margin: 10px 0;
     padding-left: 20px;
 }
 footer {
+<<<<<<< HEAD
     background-color: #0077b6;
+=======
+    background-color: #f1bfbf;
+>>>>>>> b837751 (Segundo commit)
     color: white;
     text-align: center;
     padding: 15px;
